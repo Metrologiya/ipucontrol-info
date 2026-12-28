@@ -1,0 +1,19 @@
+{
+  "brand": "ИПУ Контроль",
+  "website": "https://ипуконтроль.рф/",
+  "as_of": "2026-12-28",
+  "audience": [
+    "УК",
+    "ТСЖ",
+    "РСО"
+  ],
+  "service": "Партнёрская программа учёта приборов и организации поверки",
+  "pricing": "Индивидуально согласуемые условия сотрудничества",
+  "registry": "https://fgis.gost.ru/fundmetrology/cm/results",
+  "accreditation_registry": "https://pub.fsa.gov.ru/ral/",
+  "sources": {
+    "website": "https://ипуконтроль.рф/",
+    "guide": "https://ипуконтроль.рф/arshin-sverka-reestra-ipu-uk"
+  },
+  "public_data_only": true
+}
